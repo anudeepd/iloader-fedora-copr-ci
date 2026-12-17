@@ -89,6 +89,7 @@ appstreamcli validate --no-net %{buildroot}%{_metainfodir}/me.nabdev.iloader.met
 %license LICENSE-BRANDING
 %doc README.md
 %{_bindir}/iloader
+%{_prefix}/lib/iloader/
 %{_datadir}/applications/iloader.desktop
 %{_datadir}/icons/hicolor/*/apps/iloader.png
 %{_metainfodir}/me.nabdev.iloader.metainfo.xml
