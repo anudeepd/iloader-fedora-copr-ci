@@ -25,7 +25,7 @@
 %undefine __brp_add_determinism
 
 Name:           iloader
-Version:        2.3.1
+Version:        2.4.5
 Release:        %autorelease
 Summary:        User-friendly iOS sideloading companion
 License:        MIT
