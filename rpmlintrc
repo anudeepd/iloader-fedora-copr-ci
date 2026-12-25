@@ -1,3 +1,5 @@
+# GUI app; upstream ships no man page.
+addFilter("no-manual-page-for-binary")
 # "sideloading" and "isideload" are the project's own terms (upstream
 # description and product name); rpmlint's dictionary has no entry for them.
 addFilter("spelling-error .*sideloading")
