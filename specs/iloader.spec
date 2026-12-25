@@ -105,7 +105,7 @@ appstreamcli validate --no-net %{buildroot}%{_metainfodir}/me.nabdev.iloader.met
 # release), exactly as the earlier forced builds in these projects did.
 
 %changelog
-* Sat Sep 12 2026 Anudeep D <anudeepd2@gmail.com> - 2.3.1-4
+* Sat Sep 12 2026 Anudeep D <anudeepd2@gmail.com> - 2.4.5-1
 - Keep the payload matching upstream outside the curated desktop file: unset
   Fedora's ELF-rewriting brp hooks (brp-strip, brp-strip-comment-note,
   brp-strip-lto, brp-strip-static-archive) which drop .comment from every
