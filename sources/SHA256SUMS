@@ -3,6 +3,6 @@
 # CI records each version's hash on first sight (trust-on-first-use) and fails
 # subsequent builds if the downloaded artifact does not match the recorded hash.
 
-c7ee1583586be4591ea56b3aa4685cace74fa3a17ec345986f93ff5cd5592d8f  2.4.2
 fbebd49317844505f52a9b1256204b7610ab91232f3cc388b913a3fb2eb31dda  2.4.3
 2bf5121915571ffbac1fcac492738ca5939890df4f415b4bf9c1f38340171f7a  2.4.5
+7761b581e89933254bbcd953ecf3e6e7c622286f12d48cd739dcf9bcd0fd90ef  2.4.8
